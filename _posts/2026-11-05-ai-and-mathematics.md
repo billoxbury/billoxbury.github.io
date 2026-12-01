@@ -9,8 +9,8 @@ header:
 usemathjax: true
 ---
 
-<i><small> This blog post first appeared as <a href="
-https://www.lancaster.ac.uk/mathematics-for-ai-in-real-world-systems/research/blogs/what-is-ai-and-what-does-it-mean-for-mathematicians" target="_blank">MARS blog reference</a>.</small></i>
+<i><small> This blog post first appeared as a <a href="
+https://www.lancaster.ac.uk/mathematics-for-ai-in-real-world-systems/research/blogs/what-is-ai-and-what-does-it-mean-for-mathematicians" target="_blank">MARS blog</a>.</small></i>
 
 The <a href="https://www.lancaster.ac.uk/mathematics-for-ai-in-real-world-systems/"  target="_blank">MARS</a> blog <a href="
 https://www.lancaster.ac.uk/mathematics-for-ai-in-real-world-systems/research/blogs/what-is-machine-learning" target="_blank">What is Machine Learning?</a> introduced the machinery that underpins modern AI. In this blog I will say a bit more about AI chatbots, or **Large Language Models (LLMs)** – and in particular about their amazing emerging capabilities in mathematics itself.
